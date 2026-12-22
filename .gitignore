@@ -1,0 +1,24 @@
+# This repo is intentionally all public Markdown — no secrets, no build output.
+# These patterns keep it that way if someone adds tooling later.
+
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+secrets/
+*.key
+*.pem
+accounts.*.md
+!accounts.*.example.md
+
+# Dependencies / build
+node_modules/
+dist/
+build/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
